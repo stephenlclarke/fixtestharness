@@ -1,5 +1,7 @@
 # FIX Protocol Test Harness
 
+[![Platform: macOS · GCC 15](https://img.shields.io/badge/apple-macOS%20%C2%B7%20GCC%2015-lightgrey?logo=apple&logoColor=white)](CMakePresets.json)
+[![Platform: Linux GCC](https://img.shields.io/badge/linux-GCC-lightgrey?logo=linux)](CMakePresets.json)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_fixtestharness&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_fixtestharness)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_fixtestharness&metric=bugs)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_fixtestharness)
 [![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_fixtestharness&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_fixtestharness)
